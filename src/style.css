@@ -1,0 +1,73 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  color: #111;
+}
+
+.header {
+  background-color: #000080; /* тёмно-синий фон шапки */
+  color: #ffffff;
+  padding: 16px 20px;
+}
+
+.header h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.container {
+  padding: 20px 15px;
+}
+
+.set-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Ваш CSS-код для карточки */
+.card {
+  position: relative;
+  display: flex;
+  max-width: 300px;
+  min-height: 300px;
+  margin: 20px auto;
+  align-items: center;
+  justify-content: center;
+  background-color: lavenderblush;
+  border: solid 1px gray;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.5s;
+  transform-style: preserve-3d;
+}
+
+.card-check {
+  transform: rotateY(180deg);
+}
+
+.card::after {
+  content: 'оборотная сторона карточки 1';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: lemonchiffon;
+  border: solid 1px gray;
+  border-radius: 10px;
+  transform: rotateY(180deg);
+  backface-visibility: hidden;
+}
+
+.controls {
+  margin-top: 20px;
+  font-size: 16px;
+}
